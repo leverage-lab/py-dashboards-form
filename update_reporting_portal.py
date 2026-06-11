@@ -99,7 +99,7 @@ if 'page_data' not in st.session_state:
     st.session_state.page_data = {str(i[0]): {} for i in button_urls}  # Initialize for each page number
 
 # Ask user where to add a page
-page_type = st.radio("Where do you want to add a page?", ["Navigation Document", "Dropdown Folder", "Dashoard Pages"])
+page_type = st.radio("Where do you want to add a page?", ["Navigation Document", "Dropdown Folder", "Dashboard Pages"])
 
 # ------------------ NEW TOP-LEVEL PAGE ------------------
 if page_type == "Navigation Document":
@@ -219,7 +219,7 @@ elif page_type == "Dropdown Folder":
             st.session_state.page_data = {}  # Clear session state after creation
 
 # ------------------ DASHBOARD PAGES ------------------
-elif page_type == "Dashoard Pages":
+elif page_type == "Dashboard Pages":
     st.subheader("📑 Add Dashboard pages")
 
     # Fetch all top-level pages (dashboards)
